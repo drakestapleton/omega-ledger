@@ -1,4 +1,4 @@
-note SPDX-License-Identifier: Apache-2.0
+note SPDX-License-Identifier: MIT
 note om/ledger_gate.om: Comprehensive positive, refusal, single-bit tamper,
 note and 100,000-transfer bit-exact Delta vs Cold Full-Scan parity gate!
 

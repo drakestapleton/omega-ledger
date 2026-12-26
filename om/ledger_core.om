@@ -1,5 +1,5 @@
 om2
-note SPDX-License-Identifier: Apache-2.0
+note SPDX-License-Identifier: MIT
 note omega-ledger: Pure seeded OM-2 Fixed-Slab Double-Entry Financial Ledger
 note & Exact Algebraic Delta Rollup + Incremental FIPS 180-4 SHA-256 Merkle Engine.
 note Zero heap allocations, zero floats, hardware signed overflow traps (exit 101).

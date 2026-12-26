@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 """Pinned DGX Spark Grace X925 (CPU 7) head-to-head benchmark & parity harness for omega-ledger."""
 import hashlib
 import json

@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: Apache-2.0
+/* SPDX-License-Identifier: MIT
  * ref/sqlite_bench.c: Native C libsqlite3.so.0 head-to-head benchmark (zero Python overhead).
  * Supports :memory:, WAL synchronous=NORMAL, and WAL synchronous=FULL.
  * Uses prepared statements + BEGIN/COMMIT batching + SQL rollup & Top-8 queries.

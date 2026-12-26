@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 """Python sqlite3 reference benchmark (exact same deterministic workload, ZERO Merkle proofs)."""
 import sqlite3
 import sys

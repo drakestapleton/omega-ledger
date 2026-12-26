@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 # Build and run the complete pure seeded OM-2 omega-ledger gate suite on DGX Spark CPU 7.
 set -euo pipefail
 

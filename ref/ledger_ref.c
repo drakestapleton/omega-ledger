@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: Apache-2.0
+/* SPDX-License-Identifier: MIT
  * ref/ledger_ref.c: Portable C11 (gcc -O3 -mcpu=native) reference implementation
  * of omega-ledger for bit-exact SHA-256 parity oracle & native speed comparison.
  */

@@ -1,4 +1,4 @@
-note SPDX-License-Identifier: Apache-2.0
+note SPDX-License-Identifier: MIT
 note om/ledger_bench.om: Pinned CPU benchmark harness for pure OM-2 omega-ledger.
 note Usage: omega-ledger-bench <engine: delta|full|proof> <mode: 0|1|2>
 note   mode 0 = 5% scattered locality (204 accts/batch across full Merkle tree)

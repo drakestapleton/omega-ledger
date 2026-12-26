@@ -1,4 +1,4 @@
-note SPDX-License-Identifier: Apache-2.0
+note SPDX-License-Identifier: MIT
 note om/test_sha256_parity.om: Cross-checks our fast unrolled OM-2 SHA-256 leaf & node hashes
 note bit-for-bit against ~/canon/omega-mv/seed/ng/sha256.om (sh_all)!
 

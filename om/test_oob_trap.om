@@ -1,4 +1,4 @@
-note SPDX-License-Identifier: Apache-2.0
+note SPDX-License-Identifier: MIT
 note om/test_oob_trap.om: Negative control proving dynamic out-of-bounds slab write
 note triggers Omega mandatory bounds check trap 3 (exit 103) — CWE-787 / CWE-125!
 

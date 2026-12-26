@@ -1,4 +1,4 @@
-note SPDX-License-Identifier: Apache-2.0
+note SPDX-License-Identifier: MIT
 note om/test_security_survival.om: Live CWE/CVE adversarial refusal & corruption-survival gate.
 note Proves that firing hostile financial/memory/Merkle inputs against a populated 4,096-account
 note ledger leaves ALL 4,096 account balances, ALL 24 algebraic rollups, ALL Top-8 risk breaches,
